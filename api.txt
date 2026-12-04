@@ -1,0 +1,281 @@
+sabrogden 					Ditto						
+dpradov 					keynote-nf						
+obsidianmd 					obsidian-releases						
+ssrlive 					akelpad						
+notepad-plus-plus 				notepad-plus-plus						
+abbodi1406 					vcredist						
+ip7z 						7zip						
+mikefarah 					yq						
+jqlang 						jq						
+watchexec 					watchexec						
+windirstat 					windirstat						
+abhimanyu003 					sttr						
+thomiceli 					opengist						
+AdguardTeam 					AdGuardHome						
+go-gitea 					gitea						
+filebrowser					filebrowser						
+macchrome 					winchrome						
+Hibbiki 					chromium-win64						
+ShareX 						ShareX						
+ShareX						ShareX-Classic						
+ShareX						XerahS						
+KovaForge					XerahS						
+Open-Shell 					Open-Shell-Menu						
+rainmeter 					rainmeter						
+clsid2						mpc-hc						
+yt-dlp 						yt-dlp						
+yt-dlp						FFmpeg-Builds						
+FFmpeg-Builds					FFmpeg-Builds						
+denoland 					deno						
+gdl-org						builds						
+winfsp						winfsp						
+winfsp						sshfs-win						
+winfsp						hubfs						
+winfsp						nfs-win						
+WinMerge					winmerge						
+xmichelo					Beeftext						
+c0re100						qBittorrent-Enhanced-Edition						
+jgm						pandoc						
+cmderdev					cmder						
+Jack251970					ContextMenuManager						
+Chuyu-Team					Dism-Multi-language
+ArsenalRecon					Arsenal-Image-Mounter
+
+
+
+
+
+
+
+
+
+RROrg						rr						
+PeterSuh-Q3					tinycore-redpill						
+AuxXxilium					arc						
+AuxXxilium					arx						
+
+
+qosmio						openwrt-ipq						
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+DittoDebug_3_25_146_0.7z
+DittoPortable_3_25_146_0.zip
+DittoSetup_3_25_146_0.exe
+Ditto_3_25_146_0.appx
+
+KeyNote.NF_2.1.7.1_x64.zip
+KeyNote.NF_2.1.7.1_x86.zip
+kntSetup_2.1.7.1_x64.exe
+kntSetup_2.1.7.1_x86.exe
+
+
+Obsidian-1.15.1.exe
+
+
+akelpad-Win32.zip
+akelpad-x64.zip
+
+
+
+
+npp.8.9.9.1.Installer.exe
+npp.8.9.9.1.Installer.x64.exe
+npp.8.9.9.1.Installer.x64.msi
+npp.8.9.9.1.portable.7z
+npp.8.9.9.1.portable.minimalist.7z
+npp.8.9.9.1.portable.minimalist.arm64.7z
+npp.8.9.9.1.portable.minimalist.x64.7z
+npp.8.9.9.1.portable.x64.7z
+npp.8.9.9.1.portable.x64.zip
+npp.8.9.9.1.portable.zip
+
+
+
+VisualCppRedist_AIO_x86only.exe
+VisualCppRedist_AIO_x86_x64.exe
+VisualCppRedist_AIO_x86_x64_107.zip
+
+
+
+7z2606-extra.7z
+7z2606-x64.exe
+7z2606-x64.msi
+7z2606.exe
+7z2606.msi
+7zr.exe
+lzma2606.7z
+
+
+
+yq_windows_386.exe
+yq_windows_386.zip
+yq_windows_amd64.exe
+yq_windows_amd64.zip
+
+
+
+jq-win64.exe
+jq-windows-amd64.exe
+jq-windows-i386.exe
+
+
+
+
+
+watchexec-2.8.0-x86_64-pc-windows-msvc.zip
+
+
+
+WinDirStat-DebugSymbols.7z
+WinDirStat-x64.msi
+WinDirStat-x86.msi
+WinDirStat.7z
+WinDirStat.zip
+
+
+
+
+sttr_Windows_i386.zip
+sttr_Windows_x86_64.zip
+
+
+
+
+
+opengist1.16.0-windows-amd64.zip
+
+
+
+
+AdGuardHome_windows_386.zip
+AdGuardHome_windows_amd64.zip
+
+
+
+gitea-28.4.0-windows-amd64.exe
+gitea-28.4.0-windows-amd64.exe.xz
+
+
+
+
+windows-386-filebrowser.zip
+windows-amd64-filebrowser.zip
+
+
+
+156.0.8078.84_ungoogled_mini_installer.exe
+ungoogled-chromium-156.0.8078.84-1_Win64.7z
+
+
+chrome.7z
+mini_installer.exe
+policy_templates.zip
+
+
+
+
+Beeftext-16.0-Installer.exe
+Beeftext-16.0-PortableEdition.zip
+
+
+
+
+
+
+ShareX-22.5.0-portable-x64.zip
+ShareX-22.5.0-setup-x64.exe
+
+
+
+
+XerahS-0.33.5-win-x64-portable.zip
+XerahS-0.33.5-win-x64.exe
+XerahS-0.33.5-win-x64.msi
+
+
+XerahS-0.35.0-win-x64-portable.zip
+XerahS-0.35.0-win-x64.exe
+XerahS-0.35.0-win-x64.msi
+
+
+
+
+
+winmerge-2.16.60.2-exe.zip
+winmerge-2.16.60.2-full-src.7z
+winmerge-2.16.60.2-pdb.7z
+WinMerge-2.16.60.2-Setup.exe
+winmerge-2.16.60.2-x64-exe.zip
+winmerge-2.16.60.2-x64-pdb.7z
+WinMerge-2.16.60.2-x64-PerUser-Setup.exe
+WinMerge-2.16.60.2-x64-Setup.exe
+
+
+
+
+
+winfsp-2.2.26323.msi
+
+
+hubfs-win-1.0.22067.msi
+hubfs-win-1.0.22067.zip
+hubfs-win-0.1.21096.msi
+hubfs-win-0.1.21096.zip
+
+
+sshfs-win-3.7.21011-x64.msi
+sshfs-win-3.7.21011-x86.msi
+sshfs-win-3.5.21011-x64.msi
+sshfs-win-3.5.21011-x86.msi
+sshfs-win-3.5.20357-x64.msi
+sshfs-win-3.5.20357-x86.msi
+
+
+nfs-win-1.0.17083.msi
+
+
+MPC-HC.2.8.5.x64.exe
+MPC-HC.2.8.5.x64.zip
+MPC-HC.2.8.5.x86.exe
+MPC-HC.2.8.5.x86.zip
+
+
+
+
+
+
+
+ffmpeg-[ master / n8.1 / n9.1 ] -latest-win64-[ gpl / lgpl ].zip
+
+ffmpeg-master-latest-win64-gpl-shared.zip
+ffmpeg-master-latest-win64-gpl.zip
+ffmpeg-master-latest-win64-lgpl-shared.zip
+ffmpeg-master-latest-win64-lgpl.zip
+
+ffmpeg-n8.1-latest-win64-gpl-8.1.zip
+ffmpeg-n8.1-latest-win64-gpl-shared-8.1.zip
+ffmpeg-n8.1-latest-win64-lgpl-8.1.zip
+ffmpeg-n8.1-latest-win64-lgpl-shared-8.1.zip
+
+ffmpeg-n9.1-latest-win64-gpl-9.1.zip
+ffmpeg-n9.1-latest-win64-gpl-shared-9.1.zip
+ffmpeg-n9.1-latest-win64-lgpl-9.1.zip
+ffmpeg-n9.1-latest-win64-lgpl-shared-9.1.zip
+
+
+qbittorrent_enhanced_5.3.1.10_x64_setup.exe
+
+
+
